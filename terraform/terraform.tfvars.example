@@ -16,6 +16,6 @@ moodle_admin_password = "Admin@Atinar2024!"  # upper + lower + digit + symbol
 moodle_admin_email    = "you@example.com"
 
 # GitHub (leave github_token empty if repo is public)
-github_repo   = "ramveeramony/moodle_atinar"
+github_repo   = "Atinar-Pty-Ltd/moodle_atinar"
 github_branch = "claude/deploy-lms-aws-app-zYK5k"
 github_token  = ""

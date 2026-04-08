@@ -65,7 +65,7 @@ variable "moodle_admin_email" {
 variable "github_repo" {
   description = "GitHub repository (owner/repo) containing the Moodle code"
   type        = string
-  default     = "ramveeramony/moodle_atinar"
+  default     = "Atinar-Pty-Ltd/moodle_atinar"
 }
 
 variable "github_branch" {
