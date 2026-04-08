@@ -61,3 +61,10 @@ jsconfig.json
 UPGRADING-CURRENT.md
 .phpunit.cache
 tsconfig.aliases.json
+
+# Terraform — never commit real secrets
+/terraform/.terraform/
+/terraform/.terraform.lock.hcl
+/terraform/terraform.tfvars
+/terraform/terraform.tfstate
+/terraform/terraform.tfstate.backup
