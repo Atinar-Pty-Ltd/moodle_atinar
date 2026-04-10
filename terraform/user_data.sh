@@ -58,7 +58,9 @@ apt-get install -y nginx
 systemctl enable nginx
 
 echo "--- [4/12] Install PHP 8.3 + required extensions ---"
-# Ubuntu 24.04 ships PHP 8.3 natively
+# Ubuntu 24.04 ships PHP 8.3 natively.
+# Note: sodium, ctype, fileinfo are bundled in php8.3-common;
+#       xmlreader is bundled in php8.3-xml. Do NOT list them separately.
 apt-get install -y \
   php8.3 \
   php8.3-fpm \
@@ -69,11 +71,7 @@ apt-get install -y \
   php8.3-mbstring \
   php8.3-xml \
   php8.3-zip \
-  php8.3-sodium \
-  php8.3-opcache \
-  php8.3-xmlreader \
-  php8.3-ctype \
-  php8.3-fileinfo
+  php8.3-opcache
 
 # Verify PHP version
 php --version
