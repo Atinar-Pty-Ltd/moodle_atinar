@@ -1,0 +1,144 @@
+// =============================================================================
+// Atinar LMS — post.scss
+// Appended after all Bootstrap/Moodle SCSS. Use for visual polish only.
+// Brand colours: Primary teal #3D8FA4 | Secondary purple #7E4E82
+// =============================================================================
+
+// ── Navbar ────────────────────────────────────────────────────────────────────
+// White navbar so the Atinar logo (white background) displays cleanly.
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 3px solid #3D8FA4;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+// Ensure navbar text/icons are readable on white
+.navbar .nav-link,
+.navbar .usermenu .nav-link,
+.navbar-brand {
+    color: #2C3E3F !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #3D8FA4 !important;
+}
+
+// Logo sizing
+.navbar-brand img {
+    max-height: 44px;
+    width: auto;
+}
+
+// ── Buttons ───────────────────────────────────────────────────────────────────
+.btn-primary {
+    background-color: #3D8FA4;
+    border-color: #3D8FA4;
+    border-radius: 6px;
+    font-weight: 600;
+
+    &:hover,
+    &:focus {
+        background-color: #2d6f80;
+        border-color: #2d6f80;
+    }
+}
+
+.btn-secondary {
+    background-color: #7E4E82;
+    border-color: #7E4E82;
+    border-radius: 6px;
+    color: #ffffff;
+
+    &:hover,
+    &:focus {
+        background-color: #65396a;
+        border-color: #65396a;
+        color: #ffffff;
+    }
+}
+
+// ── Login page ────────────────────────────────────────────────────────────────
+#page-login-index {
+    .login-wrapper {
+        background: linear-gradient(145deg, #1A2E35 0%, #3D8FA4 55%, #7E4E82 100%);
+        min-height: 100vh;
+    }
+
+    .login-container {
+        border-radius: 12px;
+        box-shadow: 0 8px 40px rgba(0, 0, 0, 0.25);
+        border: none;
+    }
+
+    .login-form-heading {
+        color: #3D8FA4;
+        font-weight: 700;
+    }
+
+    // "Deliver. Innovation" tagline under logo on login
+    .site-name {
+        color: #7E4E82;
+        font-style: italic;
+        font-size: 0.85rem;
+        letter-spacing: 0.08em;
+    }
+}
+
+// ── Course cards ──────────────────────────────────────────────────────────────
+.card {
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    transition: box-shadow 0.2s ease;
+
+    &:hover {
+        box-shadow: 0 4px 16px rgba(61, 143, 164, 0.15);
+    }
+}
+
+.coursebox .course-title a {
+    color: #3D8FA4;
+    font-weight: 600;
+
+    &:hover {
+        color: #2d6f80;
+        text-decoration: underline;
+    }
+}
+
+// ── Drawers / sidebar ─────────────────────────────────────────────────────────
+#nav-drawer {
+    border-right: 2px solid rgba(61, 143, 164, 0.15);
+}
+
+// ── Footer ────────────────────────────────────────────────────────────────────
+#page-footer {
+    background-color: #1A2E35;
+    color: #9B9B9B;
+    border-top: 3px solid #3D8FA4;
+
+    a {
+        color: #3D8FA4;
+
+        &:hover {
+            color: #7E4E82;
+        }
+    }
+}
+
+// ── Progress bars / badges ────────────────────────────────────────────────────
+.progress-bar {
+    background-color: #3D8FA4;
+}
+
+.badge-primary,
+.badge.bg-primary {
+    background-color: #3D8FA4 !important;
+}
+
+// ── Focus ring (accessibility) ────────────────────────────────────────────────
+:focus-visible {
+    outline: 3px solid #7E4E82;
+    outline-offset: 2px;
+}
