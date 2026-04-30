@@ -27,7 +27,9 @@ redis-cli ping
 
 echo "--- [3/6] Enable PHP Redis module + OPcache config ---"
 phpenmod redis
-install -m 0644 "$DEPLOY_DIR/opcache.ini" /etc/php/8.3/fpm/conf.d/10-opcache.ini
+phpenmod opcache
+# Tuning at priority 99 so it overrides the mods-available defaults loaded at priority 10
+install -m 0644 "$DEPLOY_DIR/opcache.ini" /etc/php/8.3/fpm/conf.d/99-opcache-tuning.ini
 
 echo "--- [4/6] Configure fail2ban ---"
 install -m 0644 "$DEPLOY_DIR/fail2ban-sshd.local" /etc/fail2ban/jail.d/sshd.local
