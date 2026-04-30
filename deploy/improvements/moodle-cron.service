@@ -1,0 +1,15 @@
+[Unit]
+Description=Moodle scheduled task runner
+After=network.target postgresql.service php8.3-fpm.service
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+ExecStart=/usr/bin/php /var/www/moodle/admin/cli/cron.php
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+
+[Install]
+WantedBy=multi-user.target

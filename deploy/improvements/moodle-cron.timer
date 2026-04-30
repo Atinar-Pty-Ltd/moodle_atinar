@@ -1,0 +1,12 @@
+[Unit]
+Description=Run Moodle cron every minute
+Requires=moodle-cron.service
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=1min
+AccuracySec=10s
+Persistent=true
+
+[Install]
+WantedBy=timers.target
